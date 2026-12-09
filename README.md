@@ -44,7 +44,7 @@ Untitled Adventure Game adalah game co-op roguelike deckbuilder yang dibangun me
 
 Game dapat dimainkan langsung melalui Roblox:
 
-[**Mainkan di Roblox**](https://www.roblox.com/games/82723952744231) *(ganti dengan tautan game yang sudah dipublikasikan; saat ini berstatus Closed Alpha)*
+[**Mainkan di Roblox**](https://www.roblox.com/games/82723952744231) 
 
 Panduan permainan tersedia di dalam game melalui tombol **? TUTORIAL** pada menu utama.
 
