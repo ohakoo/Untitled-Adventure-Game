@@ -1,0 +1,9 @@
+{
+  "className": "BoolValue",
+  "properties": {
+    "Value": true,
+    "SerializedOverrides": {
+      "BinaryString": ""
+    }
+  }
+}

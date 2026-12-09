@@ -1,0 +1,12 @@
+{
+  "className": "NumberValue",
+  "properties": {
+    "SerializedOverrides": {
+      "BinaryString": ""
+    }
+  },
+  "attributes": {
+    "BackgroundSoundPitch": 1.0,
+    "BackgroundSoundVolume": 0.5
+  }
+}

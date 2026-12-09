@@ -1,0 +1,1 @@
+game.Workspace["PLACEHOLDER OBJECTS"]["WizardModel1 (WIP)"]["Right Arm"].Staff.FireTrailVFX.Enabled = true

@@ -1,0 +1,13 @@
+{
+  "properties": {
+    "SerializedOverrides": {
+      "BinaryString": ""
+    }
+  },
+  "attributes": {
+    "CoverTime": 0.45,
+    "Failsafe": 20.0,
+    "MinHold": 0.7,
+    "RevealTime": 0.5
+  }
+}

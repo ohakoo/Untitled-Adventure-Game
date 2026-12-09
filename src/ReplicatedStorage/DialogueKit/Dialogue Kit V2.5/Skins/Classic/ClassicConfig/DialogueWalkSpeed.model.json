@@ -1,0 +1,11 @@
+{
+  "className": "NumberValue",
+  "properties": {
+    "SerializedOverrides": {
+      "BinaryString": ""
+    }
+  },
+  "attributes": {
+    "DefaultWalkSpeed": 16.0
+  }
+}

@@ -1,0 +1,5 @@
+for _,Particles in pairs(game.Workspace["PLACEHOLDER OBJECTS"]["GoblinModel1 (WIP)"].HumanoidRootPart.PocketSandVFX:GetDescendants()) do
+        if Particles:IsA("ParticleEmitter") then
+        Particles:Emit(Particles:GetAttribute("EmitCount"))
+       end
+    end

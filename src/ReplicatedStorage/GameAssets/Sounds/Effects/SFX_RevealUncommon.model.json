@@ -1,0 +1,14 @@
+{
+  "className": "Sound",
+  "properties": {
+    "AudioContent": "rbxassetid://139329230611761",
+    "Volume": 0.4000000059604645,
+    "SerializedOverrides": {
+      "BinaryString": ""
+    },
+    "SourceAssetId": 139329230611761.0
+  },
+  "attributes": {
+    "Placeholder": "copy of SFX_StrengthT1"
+  }
+}

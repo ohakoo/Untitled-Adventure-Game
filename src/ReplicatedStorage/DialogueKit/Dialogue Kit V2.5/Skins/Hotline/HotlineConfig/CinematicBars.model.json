@@ -1,0 +1,12 @@
+{
+  "className": "BoolValue",
+  "properties": {
+    "Value": true,
+    "SerializedOverrides": {
+      "BinaryString": ""
+    }
+  },
+  "attributes": {
+    "TweenBars": true
+  }
+}

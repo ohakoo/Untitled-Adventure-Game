@@ -1,0 +1,18 @@
+{
+  "properties": {
+    "SerializedOverrides": {
+      "BinaryString": ""
+    }
+  },
+  "attributes": {
+    "ContinueController": "ButtonR1",
+    "Reply1": "One",
+    "Reply1Controller": "ButtonX",
+    "Reply2": "Two",
+    "Reply2Controller": "ButtonY",
+    "Reply3": "Three",
+    "Reply3Controller": "ButtonB",
+    "Reply4": "Four",
+    "Reply4Controller": "ButtonA"
+  }
+}

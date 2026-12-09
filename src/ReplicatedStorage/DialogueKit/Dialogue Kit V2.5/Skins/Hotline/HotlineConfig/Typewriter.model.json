@@ -1,0 +1,15 @@
+{
+  "className": "BoolValue",
+  "properties": {
+    "Value": true,
+    "SerializedOverrides": {
+      "BinaryString": ""
+    }
+  },
+  "attributes": {
+    "Sound": 0.0,
+    "SoundPitch": 1.0,
+    "Speed": 0.05,
+    "SpeedSpecial": 0.05
+  }
+}

@@ -1,0 +1,5 @@
+for _, Particles in pairs(game.Workspace["PLACEHOLDER OBJECTS"].VampireLordModel1.HumanoidRootPart.BatSwarmVFX:GetDescendants()) do
+    if Particles:IsA("ParticleEmitter") then
+        Particles.Enabled = false
+    end
+end

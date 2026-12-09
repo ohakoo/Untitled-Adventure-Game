@@ -1,0 +1,5 @@
+for _, Particles in pairs(game.Workspace.Shrieker.Head.RoarVFX:GetDescendants()) do
+    if Particles:IsA("ParticleEmitter") then
+        Particles.Enabled = false
+    end
+end

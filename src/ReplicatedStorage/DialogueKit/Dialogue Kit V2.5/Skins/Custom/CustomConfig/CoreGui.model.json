@@ -1,0 +1,14 @@
+{
+  "className": "BoolValue",
+  "properties": {
+    "Value": true,
+    "SerializedOverrides": {
+      "BinaryString": ""
+    }
+  },
+  "attributes": {
+    "BackpackEnabled": false,
+    "ChatEnabled": true,
+    "LeaderboardEnabled": true
+  }
+}

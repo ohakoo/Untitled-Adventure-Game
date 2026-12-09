@@ -1,0 +1,12 @@
+{
+  "properties": {
+    "SerializedOverrides": {
+      "BinaryString": ""
+    }
+  },
+  "attributes": {
+    "CountdownSeconds": 15.0,
+    "LoadTimeout": 60.0,
+    "StartDelay": 0.75
+  }
+}

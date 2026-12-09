@@ -1,0 +1,5 @@
+for _, Particles in pairs(game.Workspace["PLACEHOLDER OBJECTS"].TrollModel1.Head.RoarVFX:GetDescendants()) do 
+    if Particles:IsA("ParticleEmitter") then
+        Particles.Enabled = true
+    end
+end

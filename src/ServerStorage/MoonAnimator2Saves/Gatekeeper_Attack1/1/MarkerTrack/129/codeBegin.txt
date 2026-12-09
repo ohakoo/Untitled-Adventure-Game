@@ -1,0 +1,5 @@
+for _,Particles in pairs(game.Workspace["PLACEHOLDER OBJECTS"].GatekeeperModel1.HumanoidRootPart.Slash2VFX:GetDescendants()) do
+        if Particles:IsA("ParticleEmitter") then
+        Particles:Emit(Particles:GetAttribute("EmitCount"))
+       end
+    end

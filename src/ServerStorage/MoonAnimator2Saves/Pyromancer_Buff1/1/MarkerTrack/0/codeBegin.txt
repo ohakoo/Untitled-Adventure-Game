@@ -1,0 +1,5 @@
+for _, Particles in pairs(game.Workspace["PLACEHOLDER OBJECTS"]["WizardModel1 (WIP)"]["Right Arm"].Staff.FireAura:GetDescendants()) do
+    if Particles:IsA("ParticleEmitter") then
+        Particles.Enabled = false
+    end
+end

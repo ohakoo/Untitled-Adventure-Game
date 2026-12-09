@@ -1,0 +1,12 @@
+{
+  "properties": {
+    "SerializedOverrides": {
+      "BinaryString": ""
+    }
+  },
+  "attributes": {
+    "FunctionalDuringTypewriter": true,
+    "VisibleDuringReply": false,
+    "VisibleDuringTypewriter": true
+  }
+}
