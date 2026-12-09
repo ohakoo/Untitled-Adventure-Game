@@ -8,11 +8,11 @@
 
 | | |
 |---|---|
-| **Judul Skripsi** | Pembuatan Game Co-op Roguelike Deckbuilder "Untitled Adventure Game" Pada Platform Roblox *(sesuaikan dengan judul skripsi resmi)* |
+| **Judul Skripsi** | Perancangan Game Roguelite Deckbuilder dan Turn-Based Combat Untitled Adventure Game Pada Platform Roblox |
 | **Penulis** | James (535230155) |
 | **Universitas** | Universitas Tarumanagara |
 | **Fakultas** | Fakultas Teknologi Informasi |
-| **Program Studi** | Teknik Informatika *(sesuaikan jika berbeda)* |
+| **Program Studi** | Teknik Informatika |
 | **Dosen Pembimbing** | Bapak Darius Andana Haris, S.Kom., M.T.I. (Pembimbing I) |
 | | Ibu Ir. Jeanny Pragantha, M.Eng. (Pembimbing II) |
 
@@ -111,17 +111,5 @@ Panduan permainan tersedia di dalam game melalui tombol **? TUTORIAL** pada menu
     └── StarterPlayer/        # Script klien (ClientControllers)
 ```
 
----
-
-## Aset Eksternal
-
-| Aset | Fungsi |
-|------|--------|
-| Moon Animator | Pembuatan animasi karakter dan musuh |
-| Aset dari Roblox Creator Store | *(isi daftar model, tekstur, dan efek yang digunakan)* |
-| Musik latar | *(isi judul dan sumber lagu pada folder `BGM`)* |
-| Efek suara | *(isi sumber efek suara)* |
-
----
 
 *James — Universitas Tarumanagara, Fakultas Teknologi Informasi, 2026*
